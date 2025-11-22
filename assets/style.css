@@ -1,0 +1,40 @@
+body {
+  background-color: #f8fbff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background-color: #e9f2ff !important;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.book-card img {
+  height: 350px;
+  object-fit: cover;
+  border-radius: 5px 5px 0 0;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

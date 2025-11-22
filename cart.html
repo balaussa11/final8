@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest | Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">📘 BookNest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container my-5">
+  <h2 class="text-center text-primary mb-4">Your Shopping Cart</h2>
+
+  <div class="table-responsive">
+    <table class="table table-bordered text-center align-middle" id="cart-table">
+      <thead class="table-primary">
+        <tr>
+          <th>Book</th>
+          <th>Author</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body">
+        <tr><td colspan="6" class="text-muted">Your cart is empty</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="text-end mt-3">
+    <h5>Total: <span id="cart-total" class="text-primary">$0.00</span></h5>
+    <a href="checkout.html" id="checkout-btn" class="btn btn-primary mt-2">Proceed to Checkout</a>
+  </div>
+
+  <div id="checkout-message" class="alert alert-success mt-3 d-none text-center">
+    ✅ Thank you for your purchase!
+  </div>
+</main>
+
+
+
+<footer class="text-light py-4" style="background:#212529;">
+  <div class="container text-center">
+    <p class="mb-2">
+      📞 +7 (700) 123-45-67 | ✉️ support@booknest.com |  
+      our Instagram: 
+      <a href="https://www.instagram.com/book_nest" target="_blank" class="text-secondary text-decoration-none">
+        @book_nest
+      </a>
+    </p>
+    <p class="mb-2">
+      <a href="index.html" class="text-secondary text-decoration-none me-2">Home</a> |
+      <a href="books.html" class="text-secondary text-decoration-none mx-2">Books</a> |
+      <a href="contact.html" class="text-secondary text-decoration-none ms-2">Contact</a>
+    </p>
+    <p class="text-secondary small mb-0">© 2025 BookNest — All Rights Reserved</p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest | Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">📘 BookNest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container my-5">
+  <h2 class="text-center text-primary mb-4">Contact Us</h2>
+  <div class="row g-4">
+    <!-- Левая колонка: контакты и соцсети -->
+    <div class="col-md-6">
+      <div class="mb-4">
+        <h5 class="text-primary">Contact Information</h5>
+        <p>📞 Phone: +7 (700) 123-45-67</p>
+        <p>✉️ Email: support@booknest.com</p>
+        <p>📍 Address: 123 BookStreet, Almaty, Kazakhstan</p>
+        <p>Follow us:</p>
+        <div class="d-flex gap-3">
+          <a href="https://www.instagram.com/book_nest" target="_blank" class="text-primary fs-4">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="#" target="_blank" class="text-primary fs-4">
+            <i class="bi bi-telegram"></i>
+          </a>
+          <a href="#" target="_blank" class="text-primary fs-4">
+            <i class="bi bi-facebook"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Правая колонка: форма -->
+    <div class="col-md-6">
+      <form id="contact-form" class="mx-auto" style="max-width:100%;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <div id="contact-notice" class="alert alert-success mt-3 d-none text-center">✅ Message sent successfully!</div>
+    </div>
+  </div>
+</main>
+
+<footer class="text-light py-4" style="background:#212529;">
+  <div class="container text-center">
+    <p class="mb-2">
+      📞 +7 (700) 123-45-67 | ✉️ support@booknest.com |  
+      our Instagram: 
+      <a href="https://www.instagram.com/book_nest" target="_blank" class="text-secondary text-decoration-none">
+        @book_nest
+      </a>
+    </p>
+    <p class="mb-2">
+      <a href="index.html" class="text-secondary text-decoration-none me-2">Home</a> |
+      <a href="books.html" class="text-secondary text-decoration-none mx-2">Books</a> |
+      <a href="contact.html" class="text-secondary text-decoration-none ms-2">Contact</a>
+    </p>
+    <p class="text-secondary small mb-0">© 2025 BookNest — All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Контактная форма
+  $(document).ready(function() {
+    $("#contact-form").submit(function(e) {
+      e.preventDefault();
+      $("#contact-notice").removeClass("d-none").hide().slideDown(400).delay(1500).slideUp(400);
+      $(this)[0].reset();
+    });
+  });
+</script>
+
+</body>
+</html>

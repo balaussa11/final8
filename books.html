@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Books</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">📘 BookNest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-primary fw-semibold" href="books.html">Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<div id="cart-message">✅ Book added to your cart!</div>
+
+
+<main class="container my-5">
+  <h2 class="text-center text-primary mb-4">Our Book Collection</h2>
+
+  <div class="row" id="book-list">
+
+    <!-- Book Cards -->
+    <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/book1.webp" alt="Book 1" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Если наступит завтра</h5>
+          <p class="card-text">by Сидни Шелдон</p>
+          <p class="fw-semibold">$9.99</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/book2.webp" alt="Book 2" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Норвежский лес</h5>
+          <p class="card-text">by Харуки Мураками</p>
+          <p class="fw-semibold">$12.49</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/book3.webp" alt="Book 3" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Грозовой перевал</h5>
+          <p class="card-text">by Эмили Бронте</p>
+          <p class="fw-semibold">$8.79</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b4.jpg" alt="Book 4" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Унесенные ветром</h5>
+          <p class="card-text">by Шарлотта Леонард</p>
+          <p class="fw-semibold">$10.25</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+
+     <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b6.jpg" alt="Book 4" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Убийства по алфавиту</h5>
+          <p class="card-text">by Агата Кристи</p>
+          <p class="fw-semibold">$7.35</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b7.jpg" alt="Book 4" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">11/22/63</h5>
+          <p class="card-text">by Стивен Кинг</p>
+          <p class="fw-semibold">$12.25</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b8.jpg" alt="Book 4" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Теория всего</h5>
+          <p class="card-text">by Стивен Хокинг</p>
+          <p class="fw-semibold">$11.75</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b9.jpg" alt="Book 4" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Дневник памяти</h5>
+          <p class="card-text">by Николас Спаркс </p>
+          <p class="fw-semibold">$10.25</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4 mb-4">
+      <div class="card book-card shadow-sm">
+        <img src="assets/images/b5.jpg" alt="Book 5" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Анна Каренина</h5>
+          <p class="card-text">by Лев Толстой</p>
+          <p class="fw-semibold">$11.75</p>
+          <button class="btn btn-primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="cart-message" style="
+  display:none; position:fixed; top:20px; right:20px;
+  background:#0d6efd; color:white; padding:10px 20px;
+  border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  z-index:2000; font-weight:500;
+"></div>
+
+
+</main>
+
+<footer class="text-light py-4" style="background:#212529;">
+  <div class="container text-center">
+    <p class="mb-2">
+      📞 +7 (700) 123-45-67 | ✉️ support@booknest.com |  
+      our Instagram: 
+      <a href="https://www.instagram.com/book_nest" target="_blank" class="text-secondary text-decoration-none">
+        @book_nest
+      </a>
+    </p>
+    <p class="mb-2">
+      <a href="index.html" class="text-secondary text-decoration-none me-2">Home</a> |
+      <a href="books.html" class="text-secondary text-decoration-none mx-2">Books</a> |
+      <a href="contact.html" class="text-secondary text-decoration-none ms-2">Contact</a>
+    </p>
+    <p class="text-secondary small mb-0">© 2025 BookNest — All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
